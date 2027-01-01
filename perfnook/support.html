@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PerfNook support and FAQ</title>
+<meta name="description" content="Help for PerfNook, the taskbar CPU and RAM meter for Windows 11: setup, numbers, page file and hibernation file, trial and contact.">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="../"><img src="../mark.png" alt="" width="28" height="28">Ease<span>let</span></a>
+  <nav><a href="./">PerfNook</a><a href="privacy.html">Privacy</a><a href="support.html" aria-current="page">Support</a></nav>
+</div></header>
+
+<main><div class="wrap">
+  <h1>PerfNook support</h1>
+  <p class="lede">Answers to common questions. Can't find yours? <a href="#contact">Write to us</a>; a real person replies.</p>
+
+  <h2>Getting started</h2>
+
+  <details open>
+    <summary>How do I put PerfNook in its own spot on the taskbar?</summary>
+    <p>PerfNook adds small invisible taskbar icons that hold a gap next to the system tray, so your app icons stop before the meter instead of sliding under it. Windows hides new icons, so switch them on once:</p>
+    <ol>
+      <li>Open <strong>Settings → Personalization → Taskbar</strong>.</li>
+      <li>Open <strong>Other system tray icons</strong>.</li>
+      <li>Turn on <strong>PerfNook</strong> (one switch covers all its icons).</li>
+    </ol>
+    <p>The meter moves into the gap by itself. PerfNook shows this guide the first time it runs; to see it again, right-click the meter and choose <em>Position → Set up the reserved slot…</em></p>
+  </details>
+
+  <details>
+    <summary>Can I put it somewhere else on the taskbar?</summary>
+    <p>Yes. Right-click the meter, choose <em>Position → Free (drag along the taskbar)</em>, then drag it where you like. It remembers the spot. <em>Position → Reserved slot</em> puts it back next to the tray.</p>
+  </details>
+
+  <details>
+    <summary>How do I change what the meter shows?</summary>
+    <p>Right-click it. <em>Look</em> has five looks, <em>Show</em> switches the CPU, RAM and C: lines on or off, and <em>C: line shows</em> changes the C: line from how full the drive is to how much of it memory takes, or how much of the page file is in use.</p>
+  </details>
+
+  <details>
+    <summary>How do I start or stop PerfNook with Windows?</summary>
+    <p>Right-click the meter and tick or untick <em>Start with Windows</em>. You can also switch it in <strong>Settings → Apps → Startup</strong>.</p>
+  </details>
+
+  <h2>Memory and your C: drive</h2>
+
+  <details>
+    <summary>Why does memory take space on my C: drive?</summary>
+    <p>Windows keeps up to three files there:</p>
+    <ul>
+      <li><strong>Page file:</strong> extra room Windows uses when RAM runs short.</li>
+      <li><strong>Hibernation file:</strong> holds what is in RAM while the PC hibernates. Fast Startup uses it too, so it can exist even if you never hibernate.</li>
+      <li><strong>Swap file:</strong> a small file for Microsoft Store apps.</li>
+    </ul>
+    <p>The more RAM a PC has, the bigger the first two usually are.</p>
+  </details>
+
+  <details>
+    <summary>Can I delete these files to free up space?</summary>
+    <p>Don't delete them by hand; their sizes are changed in Windows' own settings. Right-click the meter and open <em>Windows settings</em> to go to the page file or the hibernation and Fast Startup settings.</p>
+    <p>We suggest leaving the page file on and letting Windows choose its size: without it, apps can close when RAM is full. PerfNook itself never changes any of these files.</p>
+  </details>
+
+  <details>
+    <summary>Only a little of the page file is in use. Why is it so big?</summary>
+    <p>Windows reserves the space ahead of time, so it is ready when RAM runs short. A big page file with little in use is normal, and usually means your PC has enough RAM.</p>
+  </details>
+
+  <h2>The numbers</h2>
+
+  <details>
+    <summary>When does a line turn red?</summary>
+    <p>CPU: at 90% or more for about 10 seconds, so a short spike doesn't count. RAM: at 90% or more. C: with less than 10 GB free.</p>
+  </details>
+
+  <details>
+    <summary>The CPU number is different from another program's.</summary>
+    <p>PerfNook updates once a second and shows how much of the time your processor was busy. Programs that update at other moments, or that also count the processor's speed, can show a different number, mostly when the PC is busy.</p>
+  </details>
+
+  <details>
+    <summary>What does "× 24" next to an app mean?</summary>
+    <p>The app is running as 24 processes, which is normal for web browsers. PerfNook adds their memory together, so you see the app's real total. Windows' own background processes are left out of the list.</p>
+  </details>
+
+  <h2>Trial and purchase</h2>
+
+  <details>
+    <summary>How does the free trial work?</summary>
+    <p>PerfNook works fully for 7 days. There are no pop-ups: one quiet line in the hover card shows the days left. To keep it, right-click the meter and choose <em>Buy PerfNook…</em>, or buy it in the Microsoft Store. You pay once; there's no subscription.</p>
+  </details>
+
+  <details>
+    <summary>I reinstalled Windows or got a new PC. Do I pay again?</summary>
+    <p>No. Your purchase belongs to your Microsoft account. Sign in to the Microsoft Store with the same account and install PerfNook from your Library.</p>
+  </details>
+
+  <details>
+    <summary>How do I get a refund?</summary>
+    <p>Refunds are handled by Microsoft. Go to <a href="https://account.microsoft.com/billing/orders">your Microsoft account order history</a> and choose <em>Request a refund</em> next to PerfNook.</p>
+  </details>
+
+  <details>
+    <summary>How do I uninstall PerfNook?</summary>
+    <p>Settings → Apps → Installed apps → PerfNook → Uninstall. Windows removes the app and its data.</p>
+  </details>
+
+  <h2 id="contact">Contact</h2>
+  <div class="card">
+    <p>Email <a href="mailto:easelet.support@gmail.com">easelet.support@gmail.com</a>. It helps to include:</p>
+    <ul>
+      <li>your Windows version (Settings → System → About),</li>
+      <li>your PerfNook version (hover over the meter: it's under the name),</li>
+      <li>what you expected and what you saw (a screenshot is great),</li>
+      <li>if something went wrong, the log: right-click the meter, choose <em>Open data folder</em> and attach <code>perfnook.log</code>.</li>
+    </ul>
+    <p class="meta">See also the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</div></main>
+
+<footer><div class="wrap">© 2027 Mostafa Hussien · PerfNook is an Easelet app · <a href="privacy.html">Privacy</a></div></footer>
+</body>
+</html>

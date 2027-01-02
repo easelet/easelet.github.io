@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SpeedNook support and FAQ</title>
-<meta name="description" content="Help for SpeedNook, the taskbar net speed meter for Windows 11: setup, numbers, totals, trial and contact.">
+<meta name="description" content="Help for SpeedNook, the taskbar net speed meter for Windows 11: setup, numbers, totals, speed test log, trial and contact.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -69,6 +69,44 @@
     <p>Hover over the meter to see them. <strong>Today</strong> starts at midnight. <strong>This month</strong> starts on day 1, or on the day you choose under <em>Month starts on</em> (handy if your internet plan resets mid-month). <strong>Session</strong> counts since SpeedNook started; double-click the meter to start a new session.</p>
   </details>
 
+  <h2 id="speed-test-log">Speed test log</h2>
+
+  <details open>
+    <summary>How do I log a speed test?</summary>
+    <ol>
+      <li>Click the meter once. The speed test log opens.</li>
+      <li>Type where you are, if you like (for example "Home"), and press <strong>Start</strong>.</li>
+      <li>Run a speed test in your browser, on the site you normally use.</li>
+    </ol>
+    <p>SpeedNook doesn't run a test itself. It measures the one in your browser from your PC's network counters and saves the result when the upload ends. If your test has no upload part, press <strong>Finish</strong> after the download. This needs SpeedNook 1.1 or later; the hover card shows your version.</p>
+  </details>
+
+  <details>
+    <summary>Why is the result different from the speed test website?</summary>
+    <p>A difference of a few percent is normal, because each one averages the speed in its own way. If the difference is bigger, pause other downloads and run the test again: SpeedNook counts everything your PC downloads and uploads during the test. Results are always in Mbps, like most speed tests, whatever unit the meter shows.</p>
+  </details>
+
+  <details>
+    <summary>SpeedNook didn't save my speed test.</summary>
+    <p>Press <strong>Start</strong> in SpeedNook first, then start the test in your browser, and leave the log open until the result appears. It works with tests that measure the download first and then the upload, each for at least 4 seconds. If the test measures both at the same time, or the upload first, try another one.</p>
+  </details>
+
+  <details>
+    <summary>How do I read the chart?</summary>
+    <p>It shows the last 30 days. Each dot is the average of one day at one place, and the line starts once you have results on two days. It opens on the place you used last: click the place name to choose another one, or <em>All places</em>. In <em>All places</em> the dots are coloured by place, and each line of the scale is 10 times the one below, so a slow café and a fast home connection fit in one chart. Point at a dot to see its day and speed.</p>
+    <p>If the screen is too low for the chart, for example Full HD at 200% scaling, the log opens without it.</p>
+  </details>
+
+  <details>
+    <summary>Where are my older results?</summary>
+    <p>The log shows your latest five. <em>Open all results</em> opens the complete list, a file you can use in Excel. To remove results, exit SpeedNook and delete <code>speedtests.csv</code>, or only the lines you don't want, from its data folder (right-click the meter → <em>Open data folder</em>).</p>
+  </details>
+
+  <details>
+    <summary>Does a speed test use a lot of data?</summary>
+    <p>It can. On a fast connection one test may use more than 1 GB, so take care on a limited plan. SpeedNook shows how much each test used.</p>
+  </details>
+
   <h2>Display</h2>
 
   <details>
@@ -111,7 +149,7 @@
       <li>what you expected and what you saw (a screenshot is great),</li>
       <li>the log file: right-click the meter → <em>Open data folder</em> → attach <code>speednook.log</code>.</li>
     </ul>
-    <p class="meta">The log holds only technical details such as start times, taskbar position and adapter names. See the <a href="privacy.html">privacy policy</a>.</p>
+    <p class="meta">The log holds only technical details such as start times, taskbar position, adapter names and the speeds of tests you log (not the place). See the <a href="privacy.html">privacy policy</a>.</p>
   </div>
 </div></main>
 

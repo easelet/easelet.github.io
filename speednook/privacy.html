@@ -17,27 +17,29 @@
 
 <main><div class="wrap">
   <h1>SpeedNook privacy policy</h1>
-  <p class="meta">Last updated: 19 December 2026</p>
+  <p class="meta">Last updated: 2 January 2027</p>
 
   <div class="card summary">
     <h2>In short</h2>
     <ul>
       <li>SpeedNook collects <strong>no personal information</strong>.</li>
       <li>It <strong>doesn't send anything over the internet</strong>: no analytics, no tracking, no ads, no account.</li>
-      <li>The little it keeps (settings and daily totals) stays <strong>on your PC</strong>, and uninstalling removes it.</li>
+      <li>The little it keeps (settings, daily totals and any speed tests you log) stays <strong>on your PC</strong>, and uninstalling removes it.</li>
     </ul>
   </div>
 
   <h2>What SpeedNook reads</h2>
   <p>To show your speed, SpeedNook asks Windows how many bytes each network adapter has sent and received. These are the same counters Windows uses for Task Manager. SpeedNook sees only these totals and the adapters' names and types (for example "Wi-Fi"). It can't see which websites you visit, what you download, or the content of any traffic.</p>
   <p>While you hover over the meter, SpeedNook also shows the name Windows gives the network you are connected to (normally your Wi-Fi name), from the same list Windows shows in Settings. The name is only shown on screen: it is never saved, logged or sent anywhere, and SpeedNook doesn't use your location.</p>
+  <p>Version 1.1 and later have a speed test log. If you use it, SpeedNook reads the same counters about four times a second while you run a speed test in your browser, and works out the speeds from them. It doesn't connect to the speed test website and doesn't know which one you use. The place saved with a result is only what you type yourself.</p>
 
   <h2>What SpeedNook stores, and where</h2>
-  <p>SpeedNook keeps three small files in its own folder on your PC (right-click the meter and choose <em>Open data folder</em> to see them):</p>
+  <p>SpeedNook keeps three small files in its own folder on your PC, and a fourth if you use the speed test log (right-click the meter and choose <em>Open data folder</em> to see them):</p>
   <ul>
     <li><code>settings.ini</code>: your choices, such as units, adapter and position.</li>
     <li><code>history.csv</code>: one line per day with that day's total downloaded and uploaded bytes, kept for 400 days, for the Today and This month totals.</li>
-    <li><code>speednook.log</code>: a short technical log (when the app started and stopped, the taskbar position, adapter names, errors), kept under 1 MB, to help fix problems.</li>
+    <li><code>speedtests.csv</code>: only if you use the speed test log. One line per test: date and time, the place you typed (if any), download and upload speed, and how much data passed during the test. Kept until you delete it.</li>
+    <li><code>speednook.log</code>: a short technical log (when the app started and stopped, the taskbar position, adapter names, trial or licence status, the technical name of a full-screen window that hid the meter, the speeds and data use of speed tests you log, errors), kept under 1 MB, to help fix problems.</li>
   </ul>
   <p>These files never leave your PC unless you choose to send them to us yourself, for example the log file with a support request.</p>
 
@@ -54,7 +56,7 @@
   <p>If SpeedNook ever crashes, Windows may send a crash report to Microsoft, depending on your Windows diagnostic settings. Microsoft can show developers anonymous crash statistics for their apps, which we use only to fix bugs.</p>
 
   <h2>Deleting your data</h2>
-  <p>Uninstall SpeedNook (Settings → Apps → Installed apps) and Windows removes its folder and everything in it. To clear the totals without uninstalling, exit SpeedNook and delete <code>history.csv</code> from its data folder.</p>
+  <p>Uninstall SpeedNook (Settings → Apps → Installed apps) and Windows removes its folder and everything in it. To clear the totals without uninstalling, exit SpeedNook and delete <code>history.csv</code> from its data folder. To clear the speed test results, delete <code>speedtests.csv</code> the same way.</p>
 
   <h2>Children</h2>
   <p>SpeedNook collects no personal information from anyone, including children.</p>

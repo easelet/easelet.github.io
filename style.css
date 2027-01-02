@@ -50,4 +50,4 @@ details > :not(summary):first-of-type { margin-top: 10px; }
 footer { border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
 footer .wrap { padding: 22px; }
 footer a { color: var(--dim); }
-@media (max-width: 520px) { h1 { font-size: 28px; } nav a { margin-left: 12px; } }
+@media (max-width: 520px) { h1 { font-size: 28px; } nav a { margin-left: 12px; } nav a:first-child { margin-left: 0; } header .wrap { flex-wrap: wrap; gap: 4px 16px; height: auto; min-height: 60px; padding-top: 12px; padding-bottom: 12px; } }
